@@ -358,7 +358,7 @@ static int power_initialize(void)
 	/* HFXT temperature compensation will be performed as long as the measured temperature
 	 * exceeds -50 degrees Celsius, and drifts 2 degrees or more.
 	 */
-	PowerLPF3_enableHFXTCompensation(-50, 2);
+	// PowerLPF3_enableHFXTCompensation(-50, 2);
 
 #ifdef CONFIG_GPIO
 	/* Enable pad power to use GPIOs by setting VDDIOPGIO. This is only done for
