@@ -1,0 +1,15 @@
+sample:
+  name: Bluetooth Peripheral Low Power
+  description: Connectable advertiser that sleeps whenever idle
+tests:
+  sample.bluetooth.peripheral_low_power:
+    harness: bluetooth
+    platform_allow:
+      - lp_em_cc2340r53
+      - lp_em_cc2745r10_q1/cc2745r10_q1
+      - lp_em_cc2755p20
+    integration_platforms:
+      - lp_em_cc2340r53
+      - lp_em_cc2745r10_q1/cc2745r10_q1
+      - lp_em_cc2755p20
+    tags: bluetooth
